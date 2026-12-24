@@ -5,7 +5,7 @@ $M(17)\ge22$ and $M(18)\ge4$ (conditional on $g(7)=16$)
 
 **Author:** David Balsa <davidbp87@gmail.com>
 
-**Repository:** REPO_URL_PLACEHOLDER
+**Repository:** https://github.com/davidbp87-droid/erdos-91-minimizer-profiles
 
 **Consent to publish:** Yes. I consent to publication of this submission
 and the linked repository.
