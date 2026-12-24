@@ -1,0 +1,9 @@
+19 distinct profiles: 1
+18 distinct profiles: 4
+17 distinct profiles: 22
+wrote data.json
+n=19: 1 profiles, all 8 distances, min2=1 max2=16 OK
+n=18: 4 profiles, all 8 distances, min2=1 max2=16 OK
+n=17: 22 profiles, all 8 distances, min2=1 max2=16 OK
+negative controls OK
+ALL CHECKS PASSED
